@@ -1,0 +1,12 @@
+Package: com.iosdump.drop
+Name: iosdumpDrop
+Description: 灵动岛液态水滴通知动画，设置实时生效无需注销
+Maintainer: iosdump
+Author: iosdump
+Section: iosdump-Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.axs.drop
+Replaces: com.axs.drop
+Icon: file:///var/jb/Library/PreferenceBundles/AxsDropPrefs.bundle/icon@2x.png
+Architecture: iphoneos-arm64
+Version: 5.2.0-2
